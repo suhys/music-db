@@ -16,6 +16,8 @@
 | `results/query_results.txt` | 쿼리 16개 실행 결과 |
 | `results/bonus_results.txt` | 보너스 실행 결과 |
 | `ERD.md` | ERD 다이어그램 (Mermaid) + 1:N 관계 정리 |
+| `DESIGN_NOTES.md` | 설계 노트 + 회고 (컬럼 타입 근거 · DB vs 엑셀 · 복잡 쿼리 단계 분해 · PK/FK · JOIN 차이) |
+| `results/screenshots/` | 쿼리 실행 결과 스크린샷 (PNG 6장) |
 
 ## 실행 방법
 
